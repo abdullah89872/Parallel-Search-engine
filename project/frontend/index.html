@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallel File Search Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 Parallel File Search Engine</h1>
+            <p>High-performance parallel file search using C++20 and web technologies</p>
+        </header>
+        
+        <div class="search-form">
+            <div class="form-group">
+                <label for="directory">Directory Path:</label>
+                <input type="text" id="directory" placeholder="e.g., /home/user/documents or C:\Users\Documents" value=".">
+            </div>
+            
+            <div class="form-group">
+                <label for="pattern">File Pattern:</label>
+                <input type="text" id="pattern" placeholder="e.g., *.txt, *.cpp, *.md" value="*">
+                <small>Supports wildcards: * and ?. Multiple patterns separated by commas</small>
+            </div>
+            
+            <div class="form-group">
+                <label for="query">Search Query:</label>
+                <input type="text" id="query" placeholder="Enter text to search for...">
+            </div>
+            
+            <div class="form-group checkbox-group">
+                <label>
+                    <input type="checkbox" id="case-sensitive"> Case Sensitive
+                </label>
+                <label>
+                    <input type="checkbox" id="whole-word"> Whole Word Only
+                </label>
+            </div>
+            
+            <button id="search-btn" class="btn btn-primary">🔎 Start Search</button>
+        </div>
+        
+        <div id="progress" class="progress-container" style="display: none;">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="progress-text" id="progress-text">Processing...</div>
+        </div>
+        
+        <div id="results" class="results-container" style="display: none;">
+            <div class="results-header">
+                <h2>Search Results</h2>
+                <div id="stats" class="stats"></div>
+            </div>
+            <div id="results-list" class="results-list"></div>
+        </div>
+        
+        <div id="error" class="error-container" style="display: none;"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

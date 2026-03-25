@@ -1,0 +1,15 @@
+Welcome to the Parallel File Search Engine Example
+===================================================
+
+This is a sample file that contains some text for searching.
+The search engine should be able to find words like "parallel"
+and "search" in this document.
+
+Parallel computing allows us to search multiple files simultaneously,
+making the search process much faster than sequential searching.
+
+Features:
+- Multi-threaded file scanning
+- Wildcard pattern matching
+- Case-sensitive and whole word options
+- JSON, CSV, and text output formats
